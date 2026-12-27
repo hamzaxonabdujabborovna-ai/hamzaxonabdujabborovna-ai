@@ -47,7 +47,8 @@ me.say_hello()
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWYKC2XF0CHSp3UEWifBMZ9h7w7qG0yW3wSw3An5xGuFI5iXZ_Mghn-Dg&s=10" alt="Telegram"  width="100"/>
   </a>
   <a href="https://instagram.com" target="gulixon_azamova">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOt4Toq8xU9fpRAOyxX22TQTOXA4s0lU3u_dvDI8_r9Q&s=10" alt="Instagram" />
+    <img src="[![Instagram](https://shields.io)](https://instagram.com)
+" alt="Instagram" />
   </a>
 </p>
 ---
