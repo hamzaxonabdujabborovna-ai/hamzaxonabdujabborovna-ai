@@ -14,7 +14,7 @@ Future Backend Developer | Python Learner | Student at Najot Ta'lim &amp; Al-Xor
 ```python
 class Developer:
     def __init__(self):
-        self.name = "Xamzaxon"
+        self.name = "Gulixon"
         self.country = "Uzbekistan"
         self.role = "Future Backend Developer"
         self.education = [
@@ -47,7 +47,7 @@ me.say_hello()
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWYKC2XF0CHSp3UEWifBMZ9h7w7qG0yW3wSw3An5xGuFI5iXZ_Mghn-Dg&s=10" alt="Telegram"  width="100"/>
   </a>
   <a href="https://instagram.com" target="gulixon_azamova">
-    <img src="" alt="Instagram" />
+    <img src="" alt="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOt4Toq8xU9fpRAOyxX22TQTOXA4s0lU3u_dvDI8_r9Q&s=10" />
   </a>
 </p>
 ---
